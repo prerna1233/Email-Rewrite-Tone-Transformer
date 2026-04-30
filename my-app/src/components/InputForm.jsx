@@ -14,7 +14,7 @@ function InputForm() {
     setLoading(true);
     setResult("");
     try {
-      const res = await fetch("http://localhost:5000/ai/rewrite", {
+      const res = await fetch("https://email-rewrite-tone-transformer.onrender.com/ai/rewrite", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
